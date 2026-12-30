@@ -136,7 +136,7 @@ concurrency:
 jobs:
   build-tweaks:
     name: Build Tweaks
-    runs-on: macos-latest
+    runs-on: macos-14
 
     steps: 
       - name: Check for conflicting inputs
